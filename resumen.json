@@ -1,19 +1,28 @@
 {
- "generado": "2026-12-01T00:01:37+00:00",
- "fecha": "2026-12-01",
- "hora": "21:01",
+ "generado": "2026-12-02T08:49:30+00:00",
+ "fecha": "2026-12-02",
+ "hora": "05:49",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
-   "kicker": "Martes 1 de diciembre",
+   "kicker": "Miércoles 2 de diciembre",
    "titulo": "Un día movido",
-   "texto": "Lo más llamativo: Edenor subió 9,5%, 3,0 veces lo que se mueve en un día normal.",
+   "texto": "Lo más llamativo: Trigo subió 6,8%, 4,8 veces lo que se mueve en un día normal.",
    "grandes": [
     {
+     "nombre": "Merval",
+     "valor": "83.894",
+     "cambio": -2.12,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
      "nombre": "Dólar CCL",
-     "valor": "$ 1.751",
-     "cambio": 0.0,
+     "valor": "$ 1.753",
+     "cambio": 0.07,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -21,8 +30,8 @@
     },
     {
      "nombre": "Riesgo país",
-     "valor": "985",
-     "cambio": 25,
+     "valor": "969",
+     "cambio": -16,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -33,163 +42,68 @@
    "link_txt": "Ver Mercados"
   },
   {
-   "id": "after",
-   "circulo": "After hours",
-   "kicker": "Después del cierre en Nueva York",
-   "titulo": "Después del cierre",
-   "texto": "Lo que se sigue operando en Nueva York después de la campana.",
-   "grandes": [
-    {
-     "nombre": "S&P 500 (futuro)",
-     "valor": "7.372",
-     "cambio": 0.28,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Nasdaq 100 (futuro)",
-     "valor": "27.181",
-     "cambio": 0.3,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Dow Jones (futuro)",
-     "valor": "50.962",
-     "cambio": 0.22,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    }
-   ],
-   "filas": [
-    {
-     "nombre": "Vista Energy",
-     "valor": "US$ 52,96",
-     "cambio": 1.98,
-     "tipo": "pct",
-     "sub": "VIST",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "IRSA",
-     "valor": "US$ 11,45",
-     "cambio": 0.97,
-     "tipo": "pct",
-     "sub": "IRS",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Banco Macro",
-     "valor": "US$ 55,50",
-     "cambio": 0.74,
-     "tipo": "pct",
-     "sub": "BMA",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Central Puerto",
-     "valor": "US$ 11,16",
-     "cambio": -0.36,
-     "tipo": "pct",
-     "sub": "poco volumen",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Cresud",
-     "valor": "US$ 8,50",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "poco volumen",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Loma Negra",
-     "valor": "US$ 8,84",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "LOMA",
-     "destacado": false,
-     "inverso": false
-    }
-   ],
-   "nota": "Fuera de horario se opera poco: con poco volumen el precio puede moverse mucho.",
-   "link": "#mercados",
-   "link_txt": "Ver en Mercados"
-  },
-  {
    "id": "acciones",
    "circulo": "Acciones",
    "kicker": "Panel líder en BYMA",
-   "titulo": "Día verde en la bolsa",
-   "texto": "16 de 22 acciones del panel líder subieron y 6 bajaron.",
+   "titulo": "Día rojo en la bolsa",
+   "texto": "7 de 22 acciones del panel líder subieron y 15 bajaron.",
    "filas": [
     {
      "nombre": "Sociedad Comercial del Plata",
-     "valor": "$ 36,60",
-     "cambio": 20.23,
+     "valor": "$ 38,10",
+     "cambio": 4.15,
      "tipo": "pct",
      "sub": "COME",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Edenor",
-     "valor": "$ 1.205",
-     "cambio": 9.34,
+     "nombre": "YPF",
+     "valor": "$ 6.070",
+     "cambio": 3.76,
      "tipo": "pct",
-     "sub": "EDN",
+     "sub": "YPFD",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Transener",
-     "valor": "$ 2.680",
-     "cambio": 8.67,
+     "nombre": "Grupo Valores",
+     "valor": "$ 518",
+     "cambio": 2.97,
      "tipo": "pct",
-     "sub": "TRAN",
+     "sub": "VALO",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "IRSA",
-     "valor": "$ 1.985",
-     "cambio": -3.64,
+     "nombre": "BBVA Argentina",
+     "valor": "$ 5.210",
+     "cambio": -7.37,
      "tipo": "pct",
-     "sub": "IRSA",
+     "sub": "BBAR",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Ternium Argentina",
-     "valor": "$ 689",
-     "cambio": -2.33,
+     "nombre": "Grupo Galicia",
+     "valor": "$ 4.782",
+     "cambio": -6.86,
      "tipo": "pct",
-     "sub": "TXAR",
+     "sub": "GGAL",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Cresud",
-     "valor": "$ 1.504",
-     "cambio": -0.85,
+     "nombre": "Supervielle",
+     "valor": "$ 1.741",
+     "cambio": -6.59,
      "tipo": "pct",
-     "sub": "CRES",
+     "sub": "SUPV",
      "destacado": false,
      "inverso": false
     }
    ],
-   "nota": "En Nueva York, Edenor subió 9,5%, su mayor suba desde el 21 de enero.",
+   "nota": "En Nueva York, BBVA Argentina bajó 7,3%.",
    "link": "#mercados",
    "link_txt": "Ver el mapa del mercado"
   },
@@ -197,13 +111,13 @@
    "id": "bonos",
    "circulo": "Bonos",
    "kicker": "Bonos en dólares (Globales)",
-   "titulo": "La curva se aplanó",
-   "texto": "El GD30 rinde 16,8% y el GD46 12,2%: la curva está invertida, los bonos cortos rinden 4,6 puntos más que los largos.",
+   "titulo": "La curva se empinó",
+   "texto": "El GD30 rinde 16,0% y el GD46 12,6%: la curva está invertida, los bonos cortos rinden 3,4 puntos más que los largos.",
    "grandes": [
     {
      "nombre": "Riesgo país",
-     "valor": "985",
-     "cambio": 25,
+     "valor": "969",
+     "cambio": -16,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -213,8 +127,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "16,8%",
-     "cambio": 192.0,
+     "valor": "16,0%",
+     "cambio": -81.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -222,8 +136,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "13,6%",
-     "cambio": 27.0,
+     "valor": "14,2%",
+     "cambio": 58.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -231,8 +145,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "13,5%",
-     "cambio": 48.0,
+     "valor": "14,2%",
+     "cambio": 75.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -240,8 +154,8 @@
     },
     {
      "nombre": "GD41",
-     "valor": "13,3%",
-     "cambio": 34.0,
+     "valor": "13,7%",
+     "cambio": 46.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -249,8 +163,8 @@
     },
     {
      "nombre": "GD46",
-     "valor": "12,2%",
-     "cambio": 1.0,
+     "valor": "12,6%",
+     "cambio": 43.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -265,12 +179,12 @@
    "id": "dolar",
    "circulo": "Dólar",
    "kicker": "Dólar y BCRA",
-   "titulo": "Dólar quieto",
+   "titulo": "El dólar blue bajó 0,9%",
    "grandes": [
     {
      "nombre": "Oficial",
-     "valor": "$ 1.625",
-     "cambio": 0.0,
+     "valor": "$ 1.630",
+     "cambio": 0.31,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -278,8 +192,8 @@
     },
     {
      "nombre": "MEP",
-     "valor": "$ 1.662",
-     "cambio": 0.0,
+     "valor": "$ 1.668",
+     "cambio": 0.39,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -287,8 +201,8 @@
     },
     {
      "nombre": "CCL",
-     "valor": "$ 1.751",
-     "cambio": 0.0,
+     "valor": "$ 1.753",
+     "cambio": 0.07,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -296,8 +210,8 @@
     },
     {
      "nombre": "Blue",
-     "valor": "$ 1.695",
-     "cambio": 0.0,
+     "valor": "$ 1.680",
+     "cambio": -0.88,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -307,7 +221,7 @@
    "filas": [
     {
      "nombre": "Brecha CCL vs. oficial",
-     "valor": "7,8%",
+     "valor": "7,5%",
      "cambio": null,
      "tipo": "pct",
      "sub": null,
@@ -316,10 +230,10 @@
     },
     {
      "nombre": "Reservas brutas",
-     "valor": "US$ 48.733 M",
+     "valor": "US$ 48.706 M",
      "cambio": null,
      "tipo": "pct",
-     "sub": "−US$ 15 M en el día",
+     "sub": "−US$ 27 M en el día",
      "destacado": false,
      "inverso": false
     }
@@ -332,30 +246,12 @@
    "circulo": "Mundo",
    "kicker": "Mercados del mundo",
    "titulo": "Afuera, lo que más se movió: Trigo",
-   "texto": "El S&P 500 subió 0,6%.",
+   "texto": "El S&P 500 subió 0,8%.",
    "filas": [
     {
      "nombre": "Trigo",
-     "valor": "US$ 216,05",
-     "cambio": 3.8,
-     "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
-     "inverso": false
-    },
-    {
-     "nombre": "Euro",
-     "valor": "1,09",
-     "cambio": -0.78,
-     "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
-     "inverso": false
-    },
-    {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 88,00",
-     "cambio": -7.8,
+     "valor": "US$ 221,47",
+     "cambio": 6.78,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
@@ -363,30 +259,48 @@
     },
     {
      "nombre": "Maíz",
-     "valor": "US$ 179,62",
-     "cambio": 2.13,
+     "valor": "US$ 182,67",
+     "cambio": 4.04,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Libra esterlina",
-     "valor": "1,30",
-     "cambio": -0.5,
+     "nombre": "Yen",
+     "valor": "161,0",
+     "cambio": 0.86,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Índice dólar (DXY)",
-     "valor": "104,42",
-     "cambio": 0.4,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
+     "nombre": "EE.UU. 3 meses",
+     "valor": "4,21%",
+     "cambio": 6.0,
+     "tipo": "pb",
+     "sub": "fuera de lo normal",
+     "destacado": true,
+     "inverso": true
+    },
+    {
+     "nombre": "EE.UU. 30 años",
+     "valor": "5,42%",
+     "cambio": 11.4,
+     "tipo": "pb",
+     "sub": "fuera de lo normal",
+     "destacado": true,
+     "inverso": true
+    },
+    {
+     "nombre": "EE.UU. 10 años",
+     "valor": "5,05%",
+     "cambio": 13.1,
+     "tipo": "pb",
+     "sub": "fuera de lo normal",
+     "destacado": true,
+     "inverso": true
     }
    ],
    "nota": "Ordenados por cuánto se salieron de lo normal, no por el tamaño del movimiento.",
@@ -400,12 +314,21 @@
    "circulo": "Semana",
    "kicker": "Semana del 30 de noviembre",
    "titulo": "La semana en 30 segundos",
-   "texto": "Lo que más se salió de lo normal: Edenor, que subió 9,5% en la semana.",
+   "texto": "Lo que más se salió de lo normal: Trigo, que subió 6,4% en la semana.",
    "grandes": [
     {
+     "nombre": "Merval",
+     "valor": "83.894",
+     "cambio": -0.01,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
      "nombre": "Dólar CCL",
-     "valor": "$ 1.751",
-     "cambio": -2.55,
+     "valor": "$ 1.753",
+     "cambio": -0.87,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -413,8 +336,8 @@
     },
     {
      "nombre": "Riesgo país",
-     "valor": "985",
-     "cambio": 25,
+     "valor": "969",
+     "cambio": 9,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -429,36 +352,27 @@
    "titulo": "Las que más subieron y bajaron",
    "filas": [
     {
+     "nombre": "YPF",
+     "valor": "US$ 34,49",
+     "cambio": 8.29,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Transportadora Gas del Sur",
+     "valor": "US$ 21,00",
+     "cambio": 2.84,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
      "nombre": "Edenor",
-     "valor": "US$ 13,57",
-     "cambio": 9.52,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Banco Macro",
-     "valor": "US$ 55,09",
-     "cambio": 5.17,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Supervielle",
-     "valor": "US$ 5,26",
-     "cambio": 4.78,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Cresud",
-     "valor": "US$ 8,50",
-     "cambio": -1.16,
+     "valor": "US$ 12,70",
+     "cambio": 2.5,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -466,17 +380,26 @@
     },
     {
      "nombre": "Globant",
-     "valor": "US$ 50,81",
-     "cambio": -1.15,
+     "valor": "US$ 47,27",
+     "cambio": -8.04,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "IRSA",
-     "valor": "US$ 11,34",
-     "cambio": -0.79,
+     "nombre": "BBVA Argentina",
+     "valor": "US$ 8,88",
+     "cambio": -3.9,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Cresud",
+     "valor": "US$ 8,34",
+     "cambio": -3.02,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -494,8 +417,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "16,8%",
-     "cambio": 192.0,
+     "valor": "16,0%",
+     "cambio": 111.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -503,8 +426,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "13,6%",
-     "cambio": 27.0,
+     "valor": "14,2%",
+     "cambio": 85.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -512,8 +435,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "13,5%",
-     "cambio": 48.0,
+     "valor": "14,2%",
+     "cambio": 123.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -521,8 +444,8 @@
     },
     {
      "nombre": "GD41",
-     "valor": "13,3%",
-     "cambio": 34.0,
+     "valor": "13,7%",
+     "cambio": 80.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -530,8 +453,8 @@
     },
     {
      "nombre": "GD46",
-     "valor": "12,2%",
-     "cambio": 1.0,
+     "valor": "12,6%",
+     "cambio": 44.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -549,26 +472,17 @@
    "filas": [
     {
      "nombre": "Trigo",
-     "valor": "US$ 216,05",
-     "cambio": 3.8,
+     "valor": "US$ 221,47",
+     "cambio": 6.4,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Euro",
-     "valor": "1,09",
-     "cambio": -0.78,
-     "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
-     "inverso": false
-    },
-    {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 88,00",
-     "cambio": -7.8,
+     "nombre": "Yen",
+     "valor": "161,0",
+     "cambio": 1.07,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
@@ -576,30 +490,39 @@
     },
     {
      "nombre": "Maíz",
-     "valor": "US$ 179,62",
-     "cambio": 2.13,
+     "valor": "US$ 182,67",
+     "cambio": 3.86,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Libra esterlina",
-     "valor": "1,30",
-     "cambio": -0.5,
+     "nombre": "EE.UU. 3 meses",
+     "valor": "4,21%",
+     "cambio": 5.4,
+     "tipo": "pb",
+     "sub": null,
+     "destacado": false,
+     "inverso": true
+    },
+    {
+     "nombre": "Euro",
+     "valor": "1,09",
+     "cambio": -0.96,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Índice dólar (DXY)",
-     "valor": "104,42",
-     "cambio": 0.4,
-     "tipo": "pct",
+     "nombre": "EE.UU. 5 años",
+     "valor": "4,89%",
+     "cambio": 14.1,
+     "tipo": "pb",
      "sub": null,
      "destacado": false,
-     "inverso": false
+     "inverso": true
     }
    ],
    "link": "#mercados",
