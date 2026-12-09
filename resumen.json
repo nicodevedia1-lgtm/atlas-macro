@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-08T22:19:56+00:00",
- "fecha": "2026-12-08",
- "hora": "19:19",
+ "generado": "2026-12-09T07:38:32+00:00",
+ "fecha": "2026-12-09",
+ "hora": "04:38",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
-   "kicker": "Martes 8 de diciembre",
+   "kicker": "Miércoles 9 de diciembre",
    "titulo": "Un día movido",
-   "texto": "Lo más llamativo: Trigo subió 5,1%, 3,7 veces lo que se mueve en un día normal.",
+   "texto": "Lo más llamativo: Trigo subió 4,5%, 3,3 veces lo que se mueve en un día normal.",
    "grandes": [
     {
      "nombre": "Dólar CCL",
@@ -31,101 +31,6 @@
    ],
    "link": "#mercados",
    "link_txt": "Ver Mercados"
-  },
-  {
-   "id": "after",
-   "circulo": "After hours",
-   "kicker": "Después del cierre en Nueva York",
-   "titulo": "Después del cierre",
-   "texto": "Lo que se sigue operando en Nueva York después de la campana.",
-   "grandes": [
-    {
-     "nombre": "S&P 500 (futuro)",
-     "valor": "7.251",
-     "cambio": 0.28,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Nasdaq 100 (futuro)",
-     "valor": "26.685",
-     "cambio": 0.73,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Dow Jones (futuro)",
-     "valor": "50.699",
-     "cambio": 0.43,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    }
-   ],
-   "filas": [
-    {
-     "nombre": "Pampa Energía",
-     "valor": "US$ 60,86",
-     "cambio": 0.31,
-     "tipo": "pct",
-     "sub": "PAM",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "YPF",
-     "valor": "US$ 32,56",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "YPF",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Transportadora Gas del Sur",
-     "valor": "US$ 20,63",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "TGS",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Vista Energy",
-     "valor": "US$ 48,57",
-     "cambio": -1.35,
-     "tipo": "pct",
-     "sub": "VIST",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Corporación América",
-     "valor": "US$ 23,76",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "CAAP",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Cresud",
-     "valor": "US$ 8,11",
-     "cambio": 0.0,
-     "tipo": "pct",
-     "sub": "CRESY",
-     "destacado": false,
-     "inverso": false
-    }
-   ],
-   "nota": "Fuera de horario se opera poco: con poco volumen el precio puede moverse mucho.",
-   "link": "#mercados",
-   "link_txt": "Ver en Mercados"
   },
   {
    "id": "acciones",
@@ -197,8 +102,8 @@
    "id": "bonos",
    "circulo": "Bonos",
    "kicker": "Bonos en dólares (Globales)",
-   "titulo": "La curva se aplanó",
-   "texto": "El GD30 rinde 13,9% y el GD46 11,8%: la curva está invertida, los bonos cortos rinden 2,2 puntos más que los largos.",
+   "titulo": "La curva, sin cambios grandes",
+   "texto": "El GD30 rinde 14,0% y el GD46 11,8%: la curva está invertida, los bonos cortos rinden 2,2 puntos más que los largos.",
    "grandes": [
     {
      "nombre": "Riesgo país",
@@ -213,8 +118,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "13,9%",
-     "cambio": 64.0,
+     "valor": "14,0%",
+     "cambio": 3.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -222,8 +127,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "13,4%",
-     "cambio": 28.0,
+     "valor": "13,5%",
+     "cambio": 1.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -232,7 +137,7 @@
     {
      "nombre": "GD38",
      "valor": "13,4%",
-     "cambio": 2.0,
+     "cambio": 1.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -241,7 +146,7 @@
     {
      "nombre": "GD41",
      "valor": "13,0%",
-     "cambio": 16.0,
+     "cambio": 1.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -250,7 +155,7 @@
     {
      "nombre": "GD46",
      "valor": "11,8%",
-     "cambio": 1.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -279,7 +184,7 @@
     {
      "nombre": "MEP",
      "valor": "$ 1.663",
-     "cambio": 0.21,
+     "cambio": 0.0,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -336,8 +241,8 @@
    "filas": [
     {
      "nombre": "Trigo",
-     "valor": "US$ 213,39",
-     "cambio": 5.07,
+     "valor": "US$ 212,47",
+     "cambio": 4.52,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
@@ -345,35 +250,35 @@
     },
     {
      "nombre": "Maíz",
-     "valor": "US$ 178,53",
-     "cambio": 2.31,
+     "valor": "US$ 178,44",
+     "cambio": 3.72,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Peso colombiano",
-     "valor": "3.493,1",
-     "cambio": 3.94,
+     "nombre": "Yen",
+     "valor": "161,3",
+     "cambio": 0.59,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Peso chileno",
-     "valor": "1.028,0",
-     "cambio": 2.19,
+     "nombre": "Yuan",
+     "valor": "6,68",
+     "cambio": 0.15,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Euro",
-     "valor": "1,09",
-     "cambio": 0.41,
+     "nombre": "Petróleo Brent",
+     "valor": "US$ 88,49",
+     "cambio": -2.49,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -381,8 +286,8 @@
     },
     {
      "nombre": "Cobre",
-     "valor": "US$ 5,58",
-     "cambio": 2.05,
+     "valor": "US$ 5,61",
+     "cambio": 2.04,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -400,7 +305,7 @@
    "circulo": "Semana",
    "kicker": "Semana del 7 de diciembre",
    "titulo": "La semana en 30 segundos",
-   "texto": "Lo que más se salió de lo normal: Trigo, que subió 4,2% en la semana.",
+   "texto": "Lo que más se salió de lo normal: Yuan, que subió 0,2% en la semana.",
    "grandes": [
     {
      "nombre": "Dólar CCL",
@@ -494,8 +399,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "13,9%",
-     "cambio": 64.0,
+     "valor": "14,0%",
+     "cambio": 67.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -503,8 +408,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "13,4%",
-     "cambio": 28.0,
+     "valor": "13,5%",
+     "cambio": 29.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -513,7 +418,7 @@
     {
      "nombre": "GD38",
      "valor": "13,4%",
-     "cambio": 2.0,
+     "cambio": 3.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -522,7 +427,7 @@
     {
      "nombre": "GD41",
      "valor": "13,0%",
-     "cambio": 16.0,
+     "cambio": 17.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -548,27 +453,36 @@
    "titulo": "Lo que más se movió en la semana",
    "filas": [
     {
-     "nombre": "Trigo",
-     "valor": "US$ 213,39",
-     "cambio": 4.17,
+     "nombre": "Yuan",
+     "valor": "6,68",
+     "cambio": 0.24,
      "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
+     "sub": null,
+     "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Yuan",
-     "valor": "6,67",
-     "cambio": 0.21,
+     "nombre": "Trigo",
+     "valor": "US$ 212,47",
+     "cambio": 3.72,
      "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Petróleo Brent",
+     "valor": "US$ 88,49",
+     "cambio": -3.43,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
      "inverso": false
     },
     {
      "nombre": "Maíz",
-     "valor": "US$ 178,53",
-     "cambio": 2.02,
+     "valor": "US$ 178,44",
+     "cambio": 1.97,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -577,7 +491,7 @@
     {
      "nombre": "Euro",
      "valor": "1,09",
-     "cambio": 0.49,
+     "cambio": 0.45,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -591,15 +505,6 @@
      "sub": null,
      "destacado": false,
      "inverso": true
-    },
-    {
-     "nombre": "Peso mexicano",
-     "valor": "19,86",
-     "cambio": 0.79,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
     }
    ],
    "link": "#mercados",
