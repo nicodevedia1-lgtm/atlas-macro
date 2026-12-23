@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-23T03:16:11+00:00",
+ "generado": "2026-12-23T17:52:44+00:00",
  "fecha": "2026-12-23",
- "hora": "00:16",
+ "hora": "14:52",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
    "kicker": "Miércoles 23 de diciembre",
-   "titulo": "El día en 30 segundos",
-   "texto": "Lo más llamativo: EE.UU. 3 meses subió 3 pb, 1,8 veces lo que se mueve en un día normal.",
+   "titulo": "Un día movido",
+   "texto": "Lo más llamativo: Petróleo Brent bajó 5,7%, 2,4 veces lo que se mueve en un día normal.",
    "grandes": [
     {
      "nombre": "Merval",
@@ -30,8 +30,8 @@
     },
     {
      "nombre": "Riesgo país",
-     "valor": "793",
-     "cambio": 8,
+     "valor": "792",
+     "cambio": -1,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -46,12 +46,39 @@
    "circulo": "Acciones",
    "kicker": "Panel líder en BYMA",
    "titulo": "Bolsa mixta",
-   "texto": "13 de 22 acciones del panel líder subieron y 9 bajaron.",
+   "texto": "11 de 22 acciones del panel líder subieron y 11 bajaron.",
    "filas": [
     {
+     "nombre": "Transener",
+     "valor": "$ 3.195",
+     "cambio": 5.44,
+     "tipo": "pct",
+     "sub": "TRAN",
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "IRSA",
+     "valor": "$ 2.100",
+     "cambio": 3.44,
+     "tipo": "pct",
+     "sub": "IRSA",
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Cresud",
+     "valor": "$ 1.526",
+     "cambio": 3.03,
+     "tipo": "pct",
+     "sub": "CRES",
+     "destacado": false,
+     "inverso": false
+    },
+    {
      "nombre": "YPF",
-     "valor": "$ 6.795",
-     "cambio": 3.34,
+     "valor": "$ 6.655",
+     "cambio": -1.98,
      "tipo": "pct",
      "sub": "YPFD",
      "destacado": false,
@@ -59,51 +86,24 @@
     },
     {
      "nombre": "BBVA Argentina",
-     "valor": "$ 6.170",
-     "cambio": 3.09,
+     "valor": "$ 6.035",
+     "cambio": -1.79,
      "tipo": "pct",
      "sub": "BBAR",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Central Puerto",
-     "valor": "$ 2.155",
-     "cambio": 2.86,
-     "tipo": "pct",
-     "sub": "CEPU",
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Transener",
-     "valor": "$ 3.022",
-     "cambio": -10.11,
-     "tipo": "pct",
-     "sub": "TRAN",
-     "destacado": false,
-     "inverso": false
-    },
-    {
      "nombre": "Metrogas",
-     "valor": "$ 2.449",
-     "cambio": -4.61,
+     "valor": "$ 2.407",
+     "cambio": -1.63,
      "tipo": "pct",
      "sub": "METR",
      "destacado": false,
      "inverso": false
-    },
-    {
-     "nombre": "Transportadora Gas del Norte",
-     "valor": "$ 3.000",
-     "cambio": -3.22,
-     "tipo": "pct",
-     "sub": "TGNO4",
-     "destacado": false,
-     "inverso": false
     }
    ],
-   "nota": "En Nueva York, Pampa Energía subió 3,2%.",
+   "nota": "En Nueva York, Telecom Argentina subió 4,8%.",
    "link": "#mercados",
    "link_txt": "Ver el mapa del mercado"
   },
@@ -111,13 +111,13 @@
    "id": "bonos",
    "circulo": "Bonos",
    "kicker": "Bonos en dólares (Globales)",
-   "titulo": "La curva, sin cambios grandes",
-   "texto": "El GD30 rinde 11,3% y el GD46 11,1%: la curva está invertida, los bonos cortos rinden 0,2 puntos más que los largos.",
+   "titulo": "La curva se empinó",
+   "texto": "El GD30 rinde 11,1% y el GD46 11,1%: la curva está casi plana.",
    "grandes": [
     {
      "nombre": "Riesgo país",
-     "valor": "793",
-     "cambio": 8,
+     "valor": "792",
+     "cambio": -1,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -127,8 +127,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "11,3%",
-     "cambio": 2.0,
+     "valor": "11,1%",
+     "cambio": -20.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -136,8 +136,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "12,1%",
-     "cambio": 1.0,
+     "valor": "12,0%",
+     "cambio": -7.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -145,8 +145,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "12,1%",
-     "cambio": 1.0,
+     "valor": "11,8%",
+     "cambio": -28.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -154,8 +154,8 @@
     },
     {
      "nombre": "GD41",
-     "valor": "11,7%",
-     "cambio": 0.0,
+     "valor": "11,6%",
+     "cambio": -13.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -164,7 +164,7 @@
     {
      "nombre": "GD46",
      "valor": "11,1%",
-     "cambio": 0.0,
+     "cambio": 4.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -245,58 +245,58 @@
    "id": "mundo",
    "circulo": "Mundo",
    "kicker": "Mercados del mundo",
-   "titulo": "Afuera, lo que más se movió: EE.UU. 3 meses",
-   "texto": "El S&P 500 bajó 0,4%.",
+   "titulo": "Afuera, lo que más se movió: Petróleo Brent",
+   "texto": "El S&P 500 bajó 0,0%.",
    "filas": [
+    {
+     "nombre": "Petróleo Brent",
+     "valor": "US$ 88,58",
+     "cambio": -5.67,
+     "tipo": "pct",
+     "sub": "fuera de lo normal",
+     "destacado": true,
+     "inverso": false
+    },
     {
      "nombre": "EE.UU. 3 meses",
      "valor": "4,33%",
-     "cambio": 2.7,
+     "cambio": 3.2,
      "tipo": "pb",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": true
     },
     {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 90,88",
-     "cambio": -3.22,
+     "nombre": "Yuan",
+     "valor": "6,69",
+     "cambio": -0.15,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Bitcoin",
-     "valor": "US$ 47.215",
-     "cambio": 4.96,
+     "nombre": "Euro Stoxx 50",
+     "valor": "6.242",
+     "cambio": 1.32,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Nikkei 225",
-     "valor": "60.342",
-     "cambio": -1.79,
+     "nombre": "Soja",
+     "valor": "US$ 469,77",
+     "cambio": 0.87,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Bovespa",
-     "valor": "167.388",
-     "cambio": 1.41,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Peso chileno",
-     "valor": "1.003,2",
-     "cambio": 1.58,
+     "nombre": "Peso mexicano",
+     "valor": "19,85",
+     "cambio": -0.47,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -356,8 +356,8 @@
     },
     {
      "nombre": "Riesgo país",
-     "valor": "793",
-     "cambio": -12,
+     "valor": "792",
+     "cambio": -13,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -372,27 +372,27 @@
    "titulo": "Las que más subieron y bajaron",
    "filas": [
     {
-     "nombre": "Supervielle",
-     "valor": "US$ 5,73",
-     "cambio": 3.99,
+     "nombre": "Central Puerto",
+     "valor": "US$ 12,47",
+     "cambio": 6.49,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "BBVA Argentina",
-     "valor": "US$ 10,19",
-     "cambio": 3.77,
+     "nombre": "Telecom Argentina",
+     "valor": "US$ 12,27",
+     "cambio": 6.01,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Pampa Energía",
-     "valor": "US$ 72,18",
-     "cambio": 3.22,
+     "nombre": "Transportadora Gas del Sur",
+     "valor": "US$ 24,34",
+     "cambio": 4.73,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -400,26 +400,26 @@
     },
     {
      "nombre": "Edenor",
-     "valor": "US$ 15,23",
-     "cambio": -0.85,
+     "valor": "US$ 15,19",
+     "cambio": -1.14,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "IRSA",
-     "valor": "US$ 11,72",
-     "cambio": -0.34,
+     "nombre": "Banco Macro",
+     "valor": "US$ 60,10",
+     "cambio": -0.68,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Vista Energy",
-     "valor": "US$ 50,41",
-     "cambio": 0.06,
+     "nombre": "Globant",
+     "valor": "US$ 40,10",
+     "cambio": 0.28,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -437,8 +437,8 @@
    "filas": [
     {
      "nombre": "GD30",
-     "valor": "11,3%",
-     "cambio": -80.0,
+     "valor": "11,1%",
+     "cambio": -102.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -446,8 +446,8 @@
     },
     {
      "nombre": "GD35",
-     "valor": "12,1%",
-     "cambio": -9.0,
+     "valor": "12,0%",
+     "cambio": -17.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -455,8 +455,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "12,1%",
-     "cambio": 26.0,
+     "valor": "11,8%",
+     "cambio": -3.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -464,8 +464,8 @@
     },
     {
      "nombre": "GD41",
-     "valor": "11,7%",
-     "cambio": -8.0,
+     "valor": "11,6%",
+     "cambio": -21.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -474,7 +474,7 @@
     {
      "nombre": "GD46",
      "valor": "11,1%",
-     "cambio": -11.0,
+     "cambio": -7.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -493,16 +493,25 @@
     {
      "nombre": "EE.UU. 3 meses",
      "valor": "4,33%",
-     "cambio": 4.0,
+     "cambio": 4.5,
      "tipo": "pb",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": true
     },
     {
-     "nombre": "Bovespa",
-     "valor": "167.388",
-     "cambio": 1.41,
+     "nombre": "Euro Stoxx 50",
+     "valor": "6.242",
+     "cambio": 1.98,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Yuan",
+     "valor": "6,69",
+     "cambio": -0.15,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -510,35 +519,26 @@
     },
     {
      "nombre": "EE.UU. 30 años",
-     "valor": "5,41%",
-     "cambio": 3.8,
+     "valor": "5,42%",
+     "cambio": 5.1,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
      "inverso": true
     },
     {
-     "nombre": "Oro",
-     "valor": "US$ 3.619",
-     "cambio": -1.6,
+     "nombre": "Nikkei 225",
+     "valor": "61.439",
+     "cambio": 1.58,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Euro Stoxx 50",
-     "valor": "6.160",
-     "cambio": 0.65,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "EE.UU. 5 años",
-     "valor": "4,85%",
-     "cambio": 3.5,
+     "nombre": "EE.UU. 10 años",
+     "valor": "5,03%",
+     "cambio": 4.7,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
