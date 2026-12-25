@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-25T17:39:19+00:00",
+ "generado": "2026-12-25T22:45:17+00:00",
  "fecha": "2026-12-25",
- "hora": "14:39",
+ "hora": "19:45",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
    "kicker": "Viernes 25 de diciembre",
    "titulo": "El día en 30 segundos",
-   "texto": "Lo más llamativo: Yuan bajó 0,5%, 5,6 veces lo que se mueve en un día normal.",
+   "texto": "Lo más llamativo: Yuan bajó 0,5%, 5,4 veces lo que se mueve en un día normal.",
    "grandes": [
     {
      "nombre": "Merval",
@@ -260,7 +260,7 @@
     {
      "nombre": "Yuan",
      "valor": "6,67",
-     "cambio": -0.52,
+     "cambio": -0.51,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
@@ -269,16 +269,7 @@
     {
      "nombre": "Libra esterlina",
      "valor": "1,28",
-     "cambio": 0.33,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Euro",
-     "valor": "1,07",
-     "cambio": 0.38,
+     "cambio": 0.36,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -288,6 +279,15 @@
      "nombre": "Índice dólar (DXY)",
      "valor": "106,06",
      "cambio": -0.29,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Euro",
+     "valor": "1,07",
+     "cambio": 0.27,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -482,7 +482,7 @@
     {
      "nombre": "Yuan",
      "valor": "6,67",
-     "cambio": -0.52,
+     "cambio": -0.51,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
@@ -517,8 +517,8 @@
     },
     {
      "nombre": "Bitcoin",
-     "valor": "US$ 49.355",
-     "cambio": 6.35,
+     "valor": "US$ 49.858",
+     "cambio": 7.44,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
