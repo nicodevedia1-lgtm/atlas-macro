@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-25T03:00:26+00:00",
+ "generado": "2026-12-25T17:39:19+00:00",
  "fecha": "2026-12-25",
- "hora": "00:00",
+ "hora": "14:39",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
    "kicker": "Viernes 25 de diciembre",
    "titulo": "El día en 30 segundos",
-   "texto": "Lo más llamativo: Yuan bajó 0,4%, 3,9 veces lo que se mueve en un día normal.",
+   "texto": "Lo más llamativo: Yuan bajó 0,5%, 5,6 veces lo que se mueve en un día normal.",
    "grandes": [
     {
      "nombre": "Merval",
-     "valor": "95.132",
-     "cambio": -0.88,
+     "valor": "95.299",
+     "cambio": 0.17,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -31,7 +31,7 @@
     {
      "nombre": "Riesgo país",
      "valor": "791",
-     "cambio": -1,
+     "cambio": 0,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -117,7 +117,7 @@
     {
      "nombre": "Riesgo país",
      "valor": "791",
-     "cambio": -1,
+     "cambio": 0,
      "tipo": "pb",
      "sub": null,
      "destacado": false,
@@ -259,44 +259,26 @@
    "filas": [
     {
      "nombre": "Yuan",
-     "valor": "6,68",
-     "cambio": -0.36,
+     "valor": "6,67",
+     "cambio": -0.52,
      "tipo": "pct",
      "sub": "fuera de lo normal",
      "destacado": true,
      "inverso": false
     },
     {
-     "nombre": "Cobre",
-     "valor": "US$ 5,51",
-     "cambio": 1.89,
+     "nombre": "Libra esterlina",
+     "valor": "1,28",
+     "cambio": 0.33,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 88,22",
-     "cambio": -2.68,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Bitcoin",
-     "valor": "US$ 49.326",
-     "cambio": 4.95,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Peso mexicano",
-     "valor": "19,82",
-     "cambio": -0.48,
+     "nombre": "Euro",
+     "valor": "1,07",
+     "cambio": 0.38,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -306,6 +288,24 @@
      "nombre": "Índice dólar (DXY)",
      "valor": "106,06",
      "cambio": -0.29,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "MSCI Mundo (ETF URTH)",
+     "valor": "US$ 199,88",
+     "cambio": 0.79,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Peso mexicano",
+     "valor": "19,84",
+     "cambio": -0.34,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -323,12 +323,12 @@
    "circulo": "Semana",
    "kicker": "Semana del 21 de diciembre",
    "titulo": "La semana en 30 segundos",
-   "texto": "Lo que más se salió de lo normal: Yuan, que bajó 0,4% en la semana.",
+   "texto": "Lo que más se salió de lo normal: Yuan, que bajó 0,5% en la semana.",
    "grandes": [
     {
      "nombre": "Merval",
-     "valor": "95.132",
-     "cambio": 2.2,
+     "valor": "95.299",
+     "cambio": 2.38,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -481,11 +481,11 @@
    "filas": [
     {
      "nombre": "Yuan",
-     "valor": "6,68",
-     "cambio": -0.36,
+     "valor": "6,67",
+     "cambio": -0.52,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     },
     {
@@ -516,9 +516,9 @@
      "inverso": false
     },
     {
-     "nombre": "Cobre",
-     "valor": "US$ 5,51",
-     "cambio": 2.42,
+     "nombre": "Bitcoin",
+     "valor": "US$ 49.355",
+     "cambio": 6.35,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
