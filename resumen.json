@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-25T22:45:17+00:00",
- "fecha": "2026-12-25",
- "hora": "19:45",
+ "generado": "2026-12-26T02:54:38+00:00",
+ "fecha": "2026-12-26",
+ "hora": "23:54",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
-   "kicker": "Viernes 25 de diciembre",
+   "kicker": "Sábado 26 de diciembre",
    "titulo": "El día en 30 segundos",
    "texto": "Lo más llamativo: Yuan bajó 0,5%, 5,4 veces lo que se mueve en un día normal.",
    "grandes": [
@@ -111,7 +111,7 @@
    "id": "bonos",
    "circulo": "Bonos",
    "kicker": "Bonos en dólares (Globales)",
-   "titulo": "La curva se empinó",
+   "titulo": "La curva, sin cambios grandes",
    "texto": "El GD30 rinde 10,1% y el GD46 11,1%: prestarle al país a más largo plazo rinde 1,0 puntos más.",
    "grandes": [
     {
@@ -128,7 +128,7 @@
     {
      "nombre": "GD30",
      "valor": "10,1%",
-     "cambio": -84.0,
+     "cambio": 2.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -145,8 +145,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "11,7%",
-     "cambio": -26.0,
+     "valor": "11,8%",
+     "cambio": 1.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -155,7 +155,7 @@
     {
      "nombre": "GD41",
      "valor": "11,6%",
-     "cambio": 1.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -164,7 +164,7 @@
     {
      "nombre": "GD46",
      "valor": "11,1%",
-     "cambio": 1.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -179,7 +179,7 @@
    "id": "dolar",
    "circulo": "Dólar",
    "kicker": "Dólar y BCRA",
-   "titulo": "El dólar MEP subió 16,0%",
+   "titulo": "Dólar quieto",
    "grandes": [
     {
      "nombre": "Oficial",
@@ -193,7 +193,7 @@
     {
      "nombre": "MEP",
      "valor": "$ 1.929",
-     "cambio": 15.98,
+     "cambio": 0.0,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -229,15 +229,6 @@
      "inverso": false
     },
     {
-     "nombre": "Compras del BCRA",
-     "valor": "US$ 71 M",
-     "cambio": null,
-     "tipo": "pct",
-     "sub": "21 de diciembre",
-     "destacado": false,
-     "inverso": false
-    },
-    {
      "nombre": "Reservas brutas",
      "valor": "US$ 52.115 M",
      "cambio": null,
@@ -268,8 +259,8 @@
     },
     {
      "nombre": "Libra esterlina",
-     "valor": "1,28",
-     "cambio": 0.36,
+     "valor": "1,27",
+     "cambio": -0.38,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -285,15 +276,6 @@
      "inverso": false
     },
     {
-     "nombre": "Euro",
-     "valor": "1,07",
-     "cambio": 0.27,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
      "nombre": "MSCI Mundo (ETF URTH)",
      "valor": "US$ 199,88",
      "cambio": 0.79,
@@ -303,9 +285,18 @@
      "inverso": false
     },
     {
-     "nombre": "Peso mexicano",
-     "valor": "19,84",
-     "cambio": -0.34,
+     "nombre": "Euro",
+     "valor": "1,07",
+     "cambio": -0.26,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Peso colombiano",
+     "valor": "3.426,9",
+     "cambio": -1.59,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -427,7 +418,7 @@
     {
      "nombre": "GD30",
      "valor": "10,1%",
-     "cambio": -203.0,
+     "cambio": -201.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -436,7 +427,7 @@
     {
      "nombre": "GD35",
      "valor": "12,0%",
-     "cambio": -22.0,
+     "cambio": -21.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -444,8 +435,8 @@
     },
     {
      "nombre": "GD38",
-     "valor": "11,7%",
-     "cambio": -5.0,
+     "valor": "11,8%",
+     "cambio": -4.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -517,8 +508,8 @@
     },
     {
      "nombre": "Bitcoin",
-     "valor": "US$ 49.858",
-     "cambio": 7.44,
+     "valor": "US$ 49.495",
+     "cambio": 6.66,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
