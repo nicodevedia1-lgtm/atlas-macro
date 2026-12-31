@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-30T22:28:32+00:00",
- "fecha": "2026-12-30",
- "hora": "19:28",
+ "generado": "2026-12-31T00:26:54+00:00",
+ "fecha": "2026-12-31",
+ "hora": "21:26",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
-   "kicker": "Miércoles 30 de diciembre",
+   "kicker": "Jueves 31 de diciembre",
    "titulo": "El día en 30 segundos",
-   "texto": "Lo más llamativo: Yuan bajó 0,8%, 8,4 veces lo que se mueve en un día normal.",
+   "texto": "Lo más llamativo: Petróleo Brent bajó 4,6%, 1,9 veces lo que se mueve en un día normal.",
    "grandes": [
     {
      "nombre": "Merval",
@@ -50,8 +50,8 @@
    "grandes": [
     {
      "nombre": "S&P 500 (futuro)",
-     "valor": "7.386",
-     "cambio": -0.93,
+     "valor": "7.384",
+     "cambio": -0.96,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -59,8 +59,8 @@
     },
     {
      "nombre": "Nasdaq 100 (futuro)",
-     "valor": "27.802",
-     "cambio": -0.78,
+     "valor": "27.794",
+     "cambio": -0.81,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -68,8 +68,8 @@
     },
     {
      "nombre": "Dow Jones (futuro)",
-     "valor": "50.302",
-     "cambio": -1.0,
+     "valor": "50.280",
+     "cambio": -1.05,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -87,20 +87,20 @@
      "inverso": false
     },
     {
-     "nombre": "Vista Energy",
-     "valor": "US$ 51,75",
-     "cambio": 0.21,
-     "tipo": "pct",
-     "sub": "VIST",
-     "destacado": false,
-     "inverso": false
-    },
-    {
      "nombre": "Transportadora Gas del Sur",
      "valor": "US$ 23,81",
      "cambio": 0.0,
      "tipo": "pct",
      "sub": "TGS",
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Pampa Energía",
+     "valor": "US$ 71,28",
+     "cambio": 0.0,
+     "tipo": "pct",
+     "sub": "PAM",
      "destacado": false,
      "inverso": false
     },
@@ -114,20 +114,20 @@
      "inverso": false
     },
     {
-     "nombre": "Corporación América",
-     "valor": "US$ 24,00",
-     "cambio": 0.0,
+     "nombre": "Vista Energy",
+     "valor": "US$ 51,30",
+     "cambio": -0.66,
      "tipo": "pct",
-     "sub": "CAAP",
+     "sub": "VIST",
      "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Cresud",
-     "valor": "US$ 8,20",
-     "cambio": 0.0,
+     "nombre": "Mercado Libre",
+     "valor": "US$ 1.462,00",
+     "cambio": -0.21,
      "tipo": "pct",
-     "sub": "CRESY",
+     "sub": "MELI",
      "destacado": false,
      "inverso": false
     }
@@ -206,7 +206,7 @@
    "id": "bonos",
    "circulo": "Bonos",
    "kicker": "Bonos en dólares (Globales)",
-   "titulo": "La curva se aplanó",
+   "titulo": "La curva, sin cambios grandes",
    "texto": "El GD30 rinde 11,4% y el GD46 11,2%: la curva está invertida, los bonos cortos rinden 0,2 puntos más que los largos.",
    "grandes": [
     {
@@ -223,7 +223,7 @@
     {
      "nombre": "GD30",
      "valor": "11,4%",
-     "cambio": 39.0,
+     "cambio": 2.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -232,7 +232,7 @@
     {
      "nombre": "GD35",
      "valor": "12,2%",
-     "cambio": 1.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -241,7 +241,7 @@
     {
      "nombre": "GD38",
      "valor": "12,2%",
-     "cambio": 23.0,
+     "cambio": 1.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -250,7 +250,7 @@
     {
      "nombre": "GD41",
      "valor": "11,8%",
-     "cambio": 9.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -259,7 +259,7 @@
     {
      "nombre": "GD46",
      "valor": "11,2%",
-     "cambio": -7.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
@@ -340,22 +340,31 @@
    "id": "mundo",
    "circulo": "Mundo",
    "kicker": "Mercados del mundo",
-   "titulo": "Afuera, lo que más se movió: Yuan",
+   "titulo": "Afuera, lo que más se movió: Petróleo Brent",
    "texto": "El S&P 500 bajó 0,8%.",
    "filas": [
     {
-     "nombre": "Yuan",
-     "valor": "6,65",
-     "cambio": -0.78,
+     "nombre": "Petróleo Brent",
+     "valor": "US$ 85,30",
+     "cambio": -4.55,
      "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
+     "sub": null,
+     "destacado": false,
      "inverso": false
     },
     {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 85,44",
-     "cambio": -4.4,
+     "nombre": "Bitcoin",
+     "valor": "US$ 50.737",
+     "cambio": 5.63,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Ether",
+     "valor": "US$ 1.613",
+     "cambio": 4.99,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -364,25 +373,7 @@
     {
      "nombre": "Cobre",
      "valor": "US$ 5,51",
-     "cambio": 2.45,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Libra esterlina",
-     "valor": "1,27",
-     "cambio": -0.57,
-     "tipo": "pct",
-     "sub": null,
-     "destacado": false,
-     "inverso": false
-    },
-    {
-     "nombre": "Euro",
-     "valor": "1,06",
-     "cambio": -0.66,
+     "cambio": 2.38,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -396,6 +387,15 @@
      "sub": null,
      "destacado": false,
      "inverso": true
+    },
+    {
+     "nombre": "Yen",
+     "valor": "162,4",
+     "cambio": -0.23,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
     }
    ],
    "nota": "Ordenados por cuánto se salieron de lo normal, no por el tamaño del movimiento.",
@@ -409,7 +409,7 @@
    "circulo": "Semana",
    "kicker": "Semana del 28 de diciembre",
    "titulo": "La semana en 30 segundos",
-   "texto": "Lo que más se salió de lo normal: Yuan, que bajó 0,8% en la semana.",
+   "texto": "Lo que más se salió de lo normal: Telecom Argentina, que bajó 9,0% en la semana.",
    "grandes": [
     {
      "nombre": "Merval",
@@ -513,7 +513,7 @@
     {
      "nombre": "GD30",
      "valor": "11,4%",
-     "cambio": 124.0,
+     "cambio": 126.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -531,7 +531,7 @@
     {
      "nombre": "GD38",
      "valor": "12,2%",
-     "cambio": 41.0,
+     "cambio": 42.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -566,18 +566,9 @@
    "titulo": "Lo que más se movió en la semana",
    "filas": [
     {
-     "nombre": "Yuan",
-     "valor": "6,65",
-     "cambio": -0.78,
-     "tipo": "pct",
-     "sub": "fuera de lo normal",
-     "destacado": true,
-     "inverso": false
-    },
-    {
      "nombre": "Petróleo Brent",
-     "valor": "US$ 85,44",
-     "cambio": -5.9,
+     "valor": "US$ 85,30",
+     "cambio": -6.06,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -585,8 +576,8 @@
     },
     {
      "nombre": "Índice dólar (DXY)",
-     "valor": "106,95",
-     "cambio": 0.84,
+     "valor": "106,98",
+     "cambio": 0.87,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -594,8 +585,8 @@
     },
     {
      "nombre": "Oro",
-     "valor": "US$ 3.537",
-     "cambio": -3.01,
+     "valor": "US$ 3.530",
+     "cambio": -3.2,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
@@ -613,7 +604,16 @@
     {
      "nombre": "Euro",
      "valor": "1,06",
-     "cambio": -0.65,
+     "cambio": -0.69,
+     "tipo": "pct",
+     "sub": null,
+     "destacado": false,
+     "inverso": false
+    },
+    {
+     "nombre": "Soja",
+     "valor": "US$ 462,97",
+     "cambio": -1.49,
      "tipo": "pct",
      "sub": null,
      "destacado": false,
