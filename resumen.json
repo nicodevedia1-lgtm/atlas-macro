@@ -1,12 +1,12 @@
 {
- "generado": "2027-01-01T18:50:28+00:00",
- "fecha": "2027-01-01",
- "hora": "15:50",
+ "generado": "2027-01-02T00:37:33+00:00",
+ "fecha": "2027-01-02",
+ "hora": "21:37",
  "dia": [
   {
    "id": "hoy",
    "circulo": "Hoy",
-   "kicker": "Viernes 1 de enero",
+   "kicker": "Sábado 2 de enero",
    "titulo": "Un día movido",
    "texto": "Lo más llamativo: Yuan bajó 0,8%, 8,2 veces lo que se mueve en un día normal.",
    "grandes": [
@@ -155,7 +155,7 @@
     {
      "nombre": "GD41",
      "valor": "11,8%",
-     "cambio": 1.0,
+     "cambio": 0.0,
      "tipo": "pb",
      "sub": "vence 2041",
      "destacado": false,
@@ -294,12 +294,12 @@
      "inverso": true
     },
     {
-     "nombre": "Petróleo Brent",
-     "valor": "US$ 90,33",
-     "cambio": 3.79,
+     "nombre": "Bitcoin",
+     "valor": "US$ 46.620",
+     "cambio": -5.48,
      "tipo": "pct",
-     "sub": null,
-     "destacado": false,
+     "sub": "fuera de lo normal",
+     "destacado": true,
      "inverso": false
     }
    ],
@@ -418,7 +418,7 @@
     {
      "nombre": "GD30",
      "valor": "11,4%",
-     "cambio": 128.0,
+     "cambio": 130.0,
      "tipo": "pb",
      "sub": "vence 2030",
      "destacado": false,
@@ -427,7 +427,7 @@
     {
      "nombre": "GD35",
      "valor": "12,2%",
-     "cambio": 21.0,
+     "cambio": 22.0,
      "tipo": "pb",
      "sub": "vence 2035",
      "destacado": false,
@@ -436,7 +436,7 @@
     {
      "nombre": "GD38",
      "valor": "12,2%",
-     "cambio": 43.0,
+     "cambio": 44.0,
      "tipo": "pb",
      "sub": "vence 2038",
      "destacado": false,
@@ -454,7 +454,7 @@
     {
      "nombre": "GD46",
      "valor": "11,2%",
-     "cambio": 8.0,
+     "cambio": 9.0,
      "tipo": "pb",
      "sub": "vence 2046",
      "destacado": false,
